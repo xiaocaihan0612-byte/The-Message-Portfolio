@@ -148,6 +148,43 @@ button {
   border-color: var(--gold);
 }
 
+/* 简历版本选择：点击「查看简历」展开两个方向 */
+.resume-menu { position: relative; flex: none; }
+.resume-menu > .nav-resume {
+  display: block;
+  cursor: pointer;
+  list-style: none;
+}
+.resume-menu > .nav-resume::-webkit-details-marker { display: none; }
+.resume-menu[open] > .nav-resume {
+  background: rgba(177, 154, 115, 0.14);
+  border-color: var(--gold);
+}
+.resume-menu-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 210px;
+  padding: 6px;
+  background: #1E1917;
+  border: 1px solid var(--gold-line-strong);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4);
+  z-index: 1001;
+}
+.resume-menu-panel a {
+  display: block;
+  padding: 10px 12px;
+  color: var(--paper);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+.resume-menu-panel a:hover, .resume-menu-panel a:focus-visible {
+  background: rgba(177, 154, 115, 0.14);
+}
+
 /* 黑胶唱片音乐开关 */
 .music-toggle {
   width: 42px; height: 42px;

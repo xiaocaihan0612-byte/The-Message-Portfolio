@@ -28,7 +28,13 @@
       <li><a href="interlude.html" data-sec="interlude">兴趣</a></li>
       <li><a class="active" href="epilogue.html" data-sec="epilogue">联系</a></li>
     </ul>
-    <a class="nav-resume" id="resume-btn" href="assets/docs/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="在新标签页查看简历 PDF">查看简历 <span aria-hidden="true">↗</span></a>
+    <details class="resume-menu">
+      <summary class="nav-resume" aria-label="选择简历版本">查看简历 <span aria-hidden="true">▾</span></summary>
+      <div class="resume-menu-panel">
+        <a href="assets/docs/resume-ai-product.pdf" target="_blank" rel="noopener noreferrer">查看AI产品方向简历 <span aria-hidden="true">↗</span></a>
+        <a href="assets/docs/resume-ai-research.pdf" target="_blank" rel="noopener noreferrer">查看AI科研项目方向简历 <span aria-hidden="true">↗</span></a>
+      </div>
+    </details>
     <button id="music-toggle" class="music-toggle" aria-label="背景音乐开关" title="背景音乐">
       <img src="assets/img/vinyl.png" alt="黑胶唱片">
     </button>
